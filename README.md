@@ -6,7 +6,8 @@
 <br>
 <img src="https://file.garden/akdyLFp1FDtnmq6d/hi.PNG" alt="" width="350"/><br>
 <br>
-<b>Coru / Benrey </b> <br>
+
+<b>Coru / [B](https://halflife-vr-but-the-ai-is-selfaware.fandom.com/wiki/Benrey)enrey </b> <br>
 She  ୨୧  He <br>
 <br>
 C+H is encouraged. <br>
@@ -15,6 +16,9 @@ C+H is encouraged. <br>
 i only follow people who's <br>
 skins i really like or think <br>
 are really cool. <br>
+<br>
+
+★ **[★](https://zrankroom.straw.page/)  [☆](https://rentry.co/goldenflowerr) [★](https://pronouns.cc/@Coruscants)** ★
 
 <br>
 <br>
@@ -50,8 +54,4 @@ ${{\color{#db9996} miscellaneous \space acc \space (here) \space}}$
 <br>
 <br>
 
-**[GIMMICKS](https://zrankroom.straw.page/) + [RENTRY](https://rentry.co/goldenflowerr)**
-
 ![](https://komarev.com/ghpvc/?username=res0nance-cascade)
-
-**[★](https://pronouns.cc/@Coruscants)**
