@@ -1,10 +1,23 @@
-
 <div align = "center">
 
 <table>
   <tr>
     <th>
+<br>
 <img src="https://file.garden/akdyLFp1FDtnmq6d/hi.PNG" alt="" width="350"/><br>
+<br>
+<b>Coru / Benrey </b> <br>
+She  ୨୧  He <br>
+<br>
+C+H is encouraged. <br>
+<i>W2I / IWC</i> <br>
+<br>
+i only follow people who's <br>
+skins i really like or think <br>
+are really cool. <br>
+
+<br>
+<br>
 
 </th>
 </tr>
@@ -38,11 +51,6 @@ ${{\color{#db9996} miscellaneous \space acc \space (here) \space}}$
 <br>
 
 **[GIMMICKS](https://zrankroom.straw.page/) + [RENTRY](https://rentry.co/goldenflowerr)**
-
-i only follow people whos skins i like or just think theyre overrall cool. 
-go follow one of my other accs. iwc at all times. -15 dni
-<br>
-i may c+h if it’s in your name watch out. this is my multifandom github that’s guaranteed to change
 
 ![](https://komarev.com/ghpvc/?username=res0nance-cascade)
 
