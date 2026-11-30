@@ -10,7 +10,7 @@
 <b>Coru / [B](https://halflife-vr-but-the-ai-is-selfaware.fandom.com/wiki/Benrey)enrey </b> <br>
 She  ୨୧  He <br>
 <br>
-C+H is encouraged. <br>
+C+H is encouraged <br>
 <i>W2I / IWC</i> <br>
 <br>
 i only follow people who's <br>
