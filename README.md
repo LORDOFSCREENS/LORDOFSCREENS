@@ -31,7 +31,7 @@ Send [Gimmicks](https://zrankroom.straw.page/)  <br>
 </table>
 
 <details closed>
-  <summary> ${{\color{#efc88d}  𓄯 }} $</summary>
+  <summary> ${{\color{#efc88d}  ✸ }} $</summary>
 <br>
 $\color{#e5b199}{\textsf{Github Name Timeline (as of 2026)}}$
 <br>
