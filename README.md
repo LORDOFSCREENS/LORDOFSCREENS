@@ -21,7 +21,7 @@ are really cool. <br>
 <br>
 Sign my [🎄](https://colormytree.me/2026/01KBYD134PHH00YK468HA3TG7P)
 
-[Strawpage](https://zrankroom.straw.page/)  <br>
+[Send Gimmicks](https://zrankroom.straw.page/)  <br>
 
 <br>
 <br>
